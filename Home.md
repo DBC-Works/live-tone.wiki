@@ -2,5 +2,5 @@ Welcome to the live-tone wiki!
 
 # Samples
 
-- beat
-- scale
+- [[beat|Sample: beat]]
+- [[scale|Sample: scale]]
