@@ -1,3 +1,4 @@
+```javascript
 Tone.Transport.bpm.value = 144
 const right = new Tone.Panner(0.3).toDestination()
 const left = new Tone.Panner(-0.3).toDestination()
@@ -52,3 +53,4 @@ LiveTone.registerPlaying(
 )
 
 Tone.Transport.start()
+```
