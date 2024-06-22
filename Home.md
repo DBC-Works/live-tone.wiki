@@ -4,3 +4,4 @@ Welcome to the live-tone wiki!
 
 - [[beat|Sample: beat]]
 - [[scale|Sample: scale]]
+- [[chord|Sample: chord]]
