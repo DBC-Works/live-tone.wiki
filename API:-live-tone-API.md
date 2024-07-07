@@ -1,21 +1,29 @@
+## Properties
+
+### Functions
+
 - `registerPlaying(playing: Stoppable): void`
 
-## Scale
+## `Scale` object
 
-- `Scale: ScaleInfo`
+### Classes
 
-### ScaleInfo
+#### ScaleInfo
 
 - `get name(): string`
 - `get rawNotes(): readonly string[]`
 - `notes(key: string, octave: number, range: number = 1): readonly string[]`
 
-## Ary
+## `Ary` object
+
+### Functions
 
 - `makeShuffled<T>(array: readonly T[]): readonly T[]`
 - `choose<T>(array: readonly T[]): T`
 
-## Itr
+## `Itr` object
+
+### Functions
 
 - `fromFirst<T>(array: readonly T[]): Generator<T>`
 - `fromLast<T>(array: readonly T[]): Generator<T>`
@@ -23,13 +31,17 @@
 - `shuffle<T>(array: readonly T[]): Generator<T>`
 - `random<T>(array: readonly T[]): Generator<T>`
 
-## Nmb
+## `Nmb` object
+
+### Functions
 
 - `randomNumber(n: number): number`
 - `randomInRange(begin: number, end: number): number`
 - `oneIn(n: number): boolean`
 
-## Chr
+## `Chr` object
+
+### Functions
 
 - `chord(root: string, type: string): string[]`
 - `majorDiatonicChords(root: string): Array<string[]>`
