@@ -3,6 +3,8 @@
 ### Functions
 
 - `registerPlaying(playing: Stoppable): void`
+- `start(): void`
+- `setBpm(bpm: number): void`
 
 ## `Scale` object
 
